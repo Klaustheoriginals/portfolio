@@ -1,0 +1,198 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<meta name="theme-color" content="#0f172a">
+<title>Manju Ennedla | Portfolio</title>
+<style>
+:root{
+  --bg: #0b1220; --card: #0f172a; --muted: #94a3b8; --text: #e5e7eb;
+  --accent: #60a5fa; --chip: #111827; --chip-border:#1f2937;
+}
+*{box-sizing:border-box}
+body{
+  margin:0;padding:0;
+  background: linear-gradient(180deg, #0b1220 0%, #0a1020 50%, #0b1220 100%);
+  color: var(--text);
+  font-family: system-ui,-apple-system,Segoe UI,Roboto,Inter,Arial;
+  line-height:1.5;
+}
+.container{max-width:1100px;margin:auto;padding:24px}
+.nav{
+  position: sticky; top:0; backdrop-filter: blur(8px);
+  background: rgba(11,18,32,0.7); border-bottom:1px solid #0b1730;
+}
+.nav-inner{display:flex;justify-content:space-between;align-items:center;padding:12px 24px}
+.brand{display:flex;align-items:center;gap:10px;font-weight:700}
+.logo{height:36px;width:36px;border-radius:12px;background:#111827;border:1px solid #1f2937;display:grid;place-items:center}
+.logo span{font-size:14px;color:#93c5fd}
+.links a{color:var(--muted);text-decoration:none;margin-left:12px;font-size:14px}
+.links a:hover{color:var(--text)}
+.btn{
+  border:none;border-radius:14px;background:#1f2937;color:var(--text);
+  padding:10px 14px;font-weight:600;border:1px solid #334155;cursor:pointer;
+}
+.btn.ghost{background:transparent}
+.btn:hover{filter:brightness(1.1)}
+.grid{display:grid;gap:16px}
+@media(min-width:880px){.grid-2{grid-template-columns:1fr 1fr}}
+.card{background:var(--card);border:1px solid #1f2937;border-radius:20px;padding:18px;box-shadow:0 10px 30px rgba(3,7,18,0.35)}
+.h1{font-size:38px;margin:0}
+.h2{font-size:24px;margin:0 0 8px 0}
+.subtle{color:var(--muted)}
+.badges{display:flex;flex-wrap:wrap;gap:8px}
+.badge{background:var(--chip);color:#cbd5e1;border:1px solid var(--chip-border);padding:6px 10px;border-radius:999px;font-size:12px}
+.section{margin-top:26px}
+.card-list{display:grid;gap:16px}
+@media(min-width:880px){.cols-2{grid-template-columns:1fr 1fr}.cols-3{grid-template-columns:1fr 1fr 1fr}}
+.footer{border-top:1px solid #0b1730;margin-top:28px;padding:18px 0;color:var(--muted);font-size:14px}
+a.inline{color:var(--accent);text-decoration:none}
+a.inline:hover{text-decoration:underline}
+.hero-actions{display:flex;flex-wrap:wrap;gap:10px;margin-top:12px}
+hr.sep{border:none;border-top:1px solid #1f2937;margin:16px 0}
+</style>
+</head>
+<body>
+<header class="nav">
+  <div class="nav-inner">
+    <div class="brand">
+      <div class="logo"><span>ME</span></div>
+      <span>Manju Ennedla</span>
+    </div>
+    <div class="links">
+      <a href="#projects">Projects</a>
+      <a href="#experience">Experience</a>
+      <a href="#skills">Skills</a>
+      <a href="#education">Education</a>
+      <a href="#certs">Certifications</a>
+      <a href="#contact">Contact</a>
+    </div>
+  </div>
+</header>
+<main class="container">
+  <section class="grid grid-2" style="margin-top:18px">
+    <div class="card">
+      <h1 class="h1">Hi, I’m Manju Ennedla</h1>
+      <div class="subtle">B.Tech CSE (IoT) • Full-Stack / Data-oriented Developer</div>
+      <div class="subtle">📍 Hyderabad, India</div>
+      <p style="margin-top:12px">
+        I build fast, data-centric web apps with clean backend APIs. Hands-on with Node.js/Express, MongoDB, Python data workflows, and security-aware development.
+      </p>
+      <div class="hero-actions">
+        <a class="btn" href="manju_resumef.pdf" target="_blank">Download Resume</a>
+        <a class="btn ghost" href="mailto:manjureddymr111@gmail.com">Email</a>
+        <a class="btn ghost" href="https://www.linkedin.com/in/manju-reddy-ennedla-796740327/" target="_blank">LinkedIn</a>
+        <a class="btn ghost" href="https://github.com/Klaustheoriginals" target="_blank">GitHub</a>
+      </div>
+    </div>
+    <div class="card">
+      <h2 class="h2">What I do</h2>
+      <div class="subtle">Building fast, data-centric web apps with clean backend APIs.</div>
+      <hr class="sep" />
+      <ul>
+        <li>Full-stack development with Node.js/Express & MongoDB.</li>
+        <li>Data extraction, cleaning & visualization (Python, Power BI).</li>
+        <li>Security-aware engineering: cloud/network fundamentals.</li>
+        <li>Performance optimization & UX improvements.</li>
+      </ul>
+    </div>
+  </section>
+
+  <section class="section card" id="about">
+    <h2 class="h2">About Me</h2>
+    <p>
+      I’m a B.Tech CSE (IoT) student passionate about building impactful, data-driven applications.
+      I enjoy learning emerging tech, optimizing systems for performance, and collaborating in teams.
+    </p>
+  </section>
+
+  <section class="section" id="projects">
+    <h2 class="h2">Projects</h2>
+    <div class="card-list cols-3">
+      <div class="card">
+        <strong>Large-Scale Web Scraping for Data Extraction</strong>
+        <p class="subtle">Scraped structured data from multiple websites using BeautifulSoup & lxml. Processed, cleaned, and stored large datasets.</p>
+        <div class="badges"><span class="badge">Python</span><span class="badge">BeautifulSoup</span><span class="badge">lxml</span><span class="badge">Data Cleaning</span></div>
+      </div>
+      <div class="card">
+        <strong>User Authentication System with Optimized CRUD</strong>
+        <p class="subtle">MongoDB-based auth system built with Node.js + Express. Speed-ups via indexing and caching.</p>
+        <div class="badges"><span class="badge">Node.js</span><span class="badge">Express</span><span class="badge">MongoDB</span><span class="badge">Caching</span></div>
+      </div>
+      <div class="card">
+        <strong>Web App for Corrupt/Anomalous Data Identification</strong>
+        <p class="subtle">Web tool leveraging ML to flag corrupt or abnormal data; integrates with spreadsheets & Python pipelines.</p>
+        <div class="badges"><span class="badge">ML</span><span class="badge">Data Quality</span><span class="badge">Pandas</span><span class="badge">Flask/FastAPI</span></div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section" id="experience">
+    <h2 class="h2">Experience</h2>
+    <div class="card-list cols-2">
+      <div class="card">
+        <strong>Wipro — Corizo (Internship)</strong>
+        <div class="subtle">Mar 2024 – May 2024</div>
+        <ul><li>Developed web-based applications with a focus on data management.</li><li>Built e-commerce features with database optimization & APIs.</li><li>Improved page load time and UX.</li></ul>
+      </div>
+      <div class="card">
+        <strong>Eduskills — Cyber Security (Virtual Internship)</strong>
+        <div class="subtle">Apr 2024 – Jun 2024</div>
+        <ul><li>Hands-on with network security, threat detection & cloud security.</li><li>Worked with NGFW concepts; completed assessments.</li></ul>
+      </div>
+    </div>
+  </section>
+
+  <section class="section" id="skills">
+    <h2 class="h2">Skills</h2>
+    <div class="card-list cols-3">
+      <div class="card"><strong>Languages</strong><div class="badges"><span class="badge">C</span><span class="badge">C++</span><span class="badge">Python</span><span class="badge">Java</span><span class="badge">SQL</span><span class="badge">HTML</span><span class="badge">CSS</span><span class="badge">JavaScript</span></div></div>
+      <div class="card"><strong>Technologies</strong><div class="badges"><span class="badge">Power BI</span></div></div>
+      <div class="card"><strong>Coursework</strong><div class="badges"><span class="badge">Data Structures & Algorithms</span><span class="badge">OOP</span><span class="badge">OS</span><span class="badge">DBMS</span><span class="badge">Computer Networks</span></div></div>
+    </div>
+  </section>
+
+  <section class="section" id="education">
+    <h2 class="h2">Education</h2>
+    <div class="card-list cols-3">
+      <div class="card"><strong>Geethanjali College of Engineering and Technology</strong><div class="subtle">B.Tech — CSE (IoT)</div><div class="subtle">CGPA: 8.9 | 2022 – 2026</div></div>
+      <div class="card"><strong>Sri Chaitanya Junior College</strong><div class="subtle">MPC — TSBIE</div><div class="subtle">Percentage: 97.8 | 2020 – 2022</div></div>
+      <div class="card"><strong>Pragna High School</strong><div class="subtle">TS Secondary Education</div><div class="subtle">Percentage: 100 | 2017 – 2020</div></div>
+    </div>
+  </section>
+
+  <section class="section" id="certs">
+    <h2 class="h2">Certifications</h2>
+    <div class="card-list cols-2">
+      <div class="card"><strong>Oracle — Java Programming</strong><div class="subtle">Credential • Available upon request</div></div>
+      <div class="card"><strong>Corizo — Web Development</strong><div class="subtle">Credential • Available upon request</div></div>
+      <div class="card"><strong>Value Added Course — Python Programming</strong><div class="subtle">Credential • Available upon request</div></div>
+      <div class="card"><strong>NPTEL — Design & Analysis of Algorithms</strong><div class="subtle">Credential • Available upon request</div></div>
+    </div>
+  </section>
+
+  <section class="section card" id="contact">
+    <h2 class="h2">Let’s build something great</h2>
+    <div class="subtle">Available for full-time roles and internships.</div>
+    <div style="display:flex;flex-wrap:wrap;gap:10px;margin-top:10px">
+      <a class="btn" href="mailto:manjureddymr111@gmail.com">Email Me</a>
+      <a class="btn ghost" href="https://www.linkedin.com/in/manju-reddy-ennedla-796740327/" target="_blank">Connect</a>
+      <a class="btn ghost" href="https://github.com/Klaustheoriginals" target="_blank">GitHub</a>
+      <a class="btn ghost" href="#projects">See Projects</a>
+    </div>
+  </section>
+
+  <footer class="footer">
+    <div style="display:flex;justify-content:space-between;flex-wrap:wrap">
+      <span>© 2025 Manju Ennedla</span>
+      <span>
+        <a class="inline" href="mailto:manjureddymr111@gmail.com">Contact</a> •
+        <a class="inline" href="https://www.linkedin.com/in/manju-reddy-ennedla-796740327/" target="_blank">LinkedIn</a> •
+        <a class="inline" href="https://github.com/Klaustheoriginals" target="_blank">GitHub</a>
+      </span>
+    </div>
+  </footer>
+</main>
+</body>
+</html>
